@@ -170,6 +170,13 @@ export const TEAM_MEMBERS: TeamMemberItem[] = [
     roleEn: 'Member',
     photoUrl: '/images/team/ionita-alina.jpg',
   },
+  {
+    id: 'dermengi-mihai-razvan',
+    name: 'Dermengi Mihai Răzvan',
+    role: 'Membru',
+    roleEn: 'Member',
+    photoUrl: '/images/team/dermengi-mihai-razvan.jpg',
+  },
 ];
 
 /** Former troupe members — add entries here with the same shape as TEAM_MEMBERS. */
