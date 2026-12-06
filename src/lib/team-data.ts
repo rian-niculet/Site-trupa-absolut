@@ -163,6 +163,13 @@ export const TEAM_MEMBERS: TeamMemberItem[] = [
     roleEn: 'Member',
     photoUrl: '/images/team/eustratiadis-theodora.jpg',
   },
+  {
+    id: 'ionita-alina',
+    name: 'Alina Ioniță',
+    role: 'Membru',
+    roleEn: 'Member',
+    photoUrl: '/images/team/ionita-alina.jpg',
+  },
 ];
 
 /** Former troupe members — add entries here with the same shape as TEAM_MEMBERS. */
