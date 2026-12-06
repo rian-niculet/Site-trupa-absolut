@@ -24,6 +24,7 @@ export const LEADERSHIP_MEMBERS: TeamMemberItem[] = [
     name: 'Albu Alin',
     role: 'Vicepreședinte',
     roleEn: 'Vice President',
+    photoUrl: '/images/team/albu-alin.jpg',
   },
   {
     id: 'grigore-denisa-andreea',
