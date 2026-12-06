@@ -1,0 +1,24 @@
+export function formatPerformanceDate(
+  iso: string,
+  timeTbd?: boolean,
+  locale: 'ro' | 'en' = 'ro'
+): string {
+  const d = new Date(iso);
+  const intlLocale = locale === 'en' ? 'en-GB' : 'ro-RO';
+  if (timeTbd) {
+    const datePart = d.toLocaleDateString(intlLocale, {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    });
+    return `${datePart} · ${
+      locale === 'en'
+        ? 'Time to be announced'
+        : 'Ora urmează să fie anunțată'
+    }`;
+  }
+  return d.toLocaleString(intlLocale, {
+    dateStyle: 'medium',
+    timeStyle: 'short',
+  });
+}
