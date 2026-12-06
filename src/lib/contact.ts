@@ -29,6 +29,9 @@ export const TROUPE_CONTACT: TroupeContactInfo = {
   venueName: 'Casa de Cultură a Studenților Galați',
   city: 'Galați, România',
   phones: [],
+  facebookUrl: 'https://www.facebook.com/profile.php?id=61567848992784',
+  instagramUrl: 'https://www.instagram.com/trupa_absolut/',
+  tiktokUrl: 'https://www.tiktok.com/@trupa.absolut',
 };
 
 export function getSocialPlatforms(
