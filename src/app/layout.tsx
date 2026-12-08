@@ -30,6 +30,26 @@ export const metadata: Metadata = {
   title: 'Trupa Absolut — Teatru, Artă & Spectacole',
   description:
     'Trupă de tineri cu pasiune pentru teatru — spectacole clasice, comedie și dramă la Casa de Cultură a Studenților Galați.',
+  keywords: [
+    'Trupa Absolut',
+    'Trupa Absolut Galați',
+    'Teatru Galați',
+    'Casa de Cultură a Studenților Galați',
+    'Gabriela Lovin',
+    'spectacole teatru tineret',
+  ],
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'ro_RO',
+    url: 'https://trupa-absolut.ro',
+    siteName: 'Trupa Absolut',
+    title: 'Trupa Absolut — Teatru, Artă & Spectacole',
+    description:
+      'Trupă de tineri cu pasiune pentru teatru — spectacole clasice, comedie și dramă la Casa de Cultură a Studenților Galați.',
+  },
 };
 
 export default async function RootLayout({

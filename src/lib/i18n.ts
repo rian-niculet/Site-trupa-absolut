@@ -16,7 +16,7 @@ export const TRANSLATIONS = {
       menuClose: 'Închide meniul',
     },
     hero: {
-      seasonPill: 'Stagiunea 2026-2027 — Întoarcerea la clasicism',
+      seasonPill: 'Stagiunea 2026-2027',
       titleStart: 'Unde',
       titleAccent: 'Masca',
       titleEnd: 'Devine Adevăr Scenic',
@@ -297,7 +297,7 @@ export const TRANSLATIONS = {
       menuClose: 'Close menu',
     },
     hero: {
-      seasonPill: '2026-2027 Season — Return to Classicism',
+      seasonPill: '2026-2027 Season',
       titleStart: 'Where the',
       titleAccent: 'Mask',
       titleEnd: 'Becomes Scenic Truth',
