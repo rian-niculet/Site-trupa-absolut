@@ -221,6 +221,11 @@ export const TRANSLATIONS = {
               note: 'Adaptare după „Ivan Turbincă” de Ion Creangă · Stagiunea 2022-2023 · Regia: Gabriela Lovin',
               slug: 'jocul-cu-nemurirea',
             },
+            {
+              title: 'Doctor fără voie',
+              note: 'Adaptare liberă după J.B.P. Molière · Trupa Absolut & Trupa 30+ · Regia: Gabriela Lovin',
+              slug: 'doctor-fara-voie',
+            },
           ],
         },
       ],
@@ -495,6 +500,11 @@ export const TRANSLATIONS = {
               title: 'Jocul cu Nemurirea',
               note: 'Adapted from “Ivan Turbincă” by Ion Creangă · 2022-2023 Season · Directed by Gabriela Lovin',
               slug: 'jocul-cu-nemurirea',
+            },
+            {
+              title: 'Doctor fără voie',
+              note: 'Free adaptation after J.B.P. Molière · Trupa Absolut & Trupa 30+ · Directed by Gabriela Lovin',
+              slug: 'doctor-fara-voie',
             },
           ],
         },
