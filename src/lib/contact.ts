@@ -34,6 +34,16 @@ export const TROUPE_CONTACT: TroupeContactInfo = {
       labelEn: 'Gabriela Lovin',
       number: '0753 063 725',
     },
+    {
+      label: 'Alin Albu',
+      labelEn: 'Alin Albu',
+      number: '0758 131 438',
+    },
+    {
+      label: 'Denisa Grigore',
+      labelEn: 'Denisa Grigore',
+      number: '0758 701 497',
+    },
   ],
   facebookUrl: 'https://www.facebook.com/profile.php?id=61567848992784',
   instagramUrl: 'https://www.instagram.com/trupa_absolut/',
