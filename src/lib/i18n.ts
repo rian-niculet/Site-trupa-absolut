@@ -207,7 +207,7 @@ export const TRANSLATIONS = {
         },
         {
           id: '2022-2023',
-          season: 'Începuturile Trupei Absolut',
+          season: 'Stagiunea 2022-2023',
           theme: 'Stagiunea 2022-2023',
           summary:
             'Producțiile și momentele scenice ale Trupei Absolut din stagiunea 2022-2023.',
@@ -488,7 +488,7 @@ export const TRANSLATIONS = {
         },
         {
           id: '2022-2023',
-          season: 'Origins of Trupa Absolut',
+          season: '2022-2023 Season',
           theme: '2022-2023 Season',
           summary:
             'Productions and stage moments of Trupa Absolut from the 2022-2023 season.',

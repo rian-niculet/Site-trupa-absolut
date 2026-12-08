@@ -61,11 +61,8 @@ export function SeasonsAccordion() {
                   )}
                 </span>
                 <div>
-                  <p className="text-[11px] uppercase tracking-[0.22em] text-gold-400 sm:text-xs sm:tracking-[0.25em]">
+                  <h2 className="font-display text-xl font-semibold text-gold-100 sm:text-3xl">
                     {item.season}
-                  </p>
-                  <h2 className="mt-0.5 font-display text-xl font-semibold text-gold-100 sm:text-3xl">
-                    {item.theme}
                   </h2>
                 </div>
               </div>
