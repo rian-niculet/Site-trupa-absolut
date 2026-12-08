@@ -3,13 +3,22 @@ import { asc, eq } from 'drizzle-orm';
 import { getDb, isDatabaseConfigured, performances, shows } from '@/db';
 import { ARCHIVE_SHOWS, DEMO_SHOWS, type DemoShow } from '@/lib/demo-data';
 
+function sortShowsByPerformanceDate(list: DemoShow[]): DemoShow[] {
+  return [...list].sort((a, b) => {
+    if (Boolean(a.dateTbd) !== Boolean(b.dateTbd)) {
+      return a.dateTbd ? 1 : -1;
+    }
+    return new Date(a.nextDate).getTime() - new Date(b.nextDate).getTime();
+  });
+}
+
 export async function loadAllShows(): Promise<{
   shows: DemoShow[];
   isDemoMode: boolean;
 }> {
   const db = getDb();
   if (!db || !isDatabaseConfigured()) {
-    return { shows: DEMO_SHOWS, isDemoMode: true };
+    return { shows: sortShowsByPerformanceDate(DEMO_SHOWS), isDemoMode: true };
   }
 
   try {
@@ -56,10 +65,10 @@ export async function loadAllShows(): Promise<{
     }
 
     return result.length > 0
-      ? { shows: result, isDemoMode: false }
-      : { shows: DEMO_SHOWS, isDemoMode: true };
+      ? { shows: sortShowsByPerformanceDate(result), isDemoMode: false }
+      : { shows: sortShowsByPerformanceDate(DEMO_SHOWS), isDemoMode: true };
   } catch {
-    return { shows: DEMO_SHOWS, isDemoMode: true };
+    return { shows: sortShowsByPerformanceDate(DEMO_SHOWS), isDemoMode: true };
   }
 }
 

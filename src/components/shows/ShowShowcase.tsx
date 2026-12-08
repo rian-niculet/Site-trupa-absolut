@@ -93,7 +93,7 @@ export function ShowShowcase({
                   <p className="flex items-center gap-2">
                     <Calendar className="h-3.5 w-3.5 shrink-0 text-gold-400" />
                     <span>
-                      {formatPerformanceDate(show.nextDate, show.timeTbd, locale)}
+                      {formatPerformanceDate(show.nextDate, show.timeTbd, locale, show.dateTbd)}
                     </span>
                   </p>
                   <p className="flex items-center gap-2">

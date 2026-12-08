@@ -174,7 +174,7 @@ export function ShowDetailClient({ show }: { show: DemoShow }) {
           <div className="mt-6 space-y-2.5 border-t border-gold-500/20 pt-5 text-xs text-ivory-200/80">
             <p className="flex items-center gap-2">
               <Calendar className="h-4 w-4 shrink-0 text-gold-400" />
-              {formatPerformanceDate(show.nextDate, show.timeTbd, locale)}
+              {formatPerformanceDate(show.nextDate, show.timeTbd, locale, show.dateTbd)}
             </p>
             <p className="flex items-center gap-2">
               <MapPin className="h-4 w-4 shrink-0 text-gold-400" />
@@ -207,7 +207,7 @@ export function ShowDetailClient({ show }: { show: DemoShow }) {
               {copied ? t.showDetail.linkCopied : t.showDetail.shareShow}
             </button>
 
-            {!show.isArchive && !show.timeTbd && (
+            {!show.isArchive && !show.timeTbd && !show.dateTbd && (
               <a
                 href={buildGoogleCalendarUrl(show, synopsis)}
                 target="_blank"

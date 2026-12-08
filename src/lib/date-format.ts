@@ -1,8 +1,14 @@
 export function formatPerformanceDate(
   iso: string,
   timeTbd?: boolean,
-  locale: 'ro' | 'en' = 'ro'
+  locale: 'ro' | 'en' = 'ro',
+  dateTbd?: boolean
 ): string {
+  if (dateTbd) {
+    return locale === 'en'
+      ? 'Date to be announced'
+      : 'Data urmează să fie anunțată';
+  }
   const d = new Date(iso);
   const intlLocale = locale === 'en' ? 'en-GB' : 'ro-RO';
   if (timeTbd) {

@@ -24,6 +24,7 @@ export interface DemoShow {
   posterUrl?: string;
   isArchive?: boolean;
   nextDate: string;
+  dateTbd?: boolean;
   timeTbd: boolean;
   venue: string;
   cast: CastMemberItem[];
@@ -157,8 +158,9 @@ export const DEMO_SHOWS: DemoShow[] = [
     durationMinutes: 50,
     maskVariant: 'duet',
     posterUrl: '/images/posters/academia-de-mofturi.jpg',
-    nextDate: '2026-12-27T19:00:00+02:00',
-    timeTbd: false,
+    nextDate: '2099-12-31T19:00:00+02:00',
+    dateTbd: true,
+    timeTbd: true,
     venue: 'Casa de Cultură a Studenților Galați',
     cast: [
       { actor: 'Gabriela Lovin', role: 'Realizare & Distribuție' },
