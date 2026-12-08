@@ -11,10 +11,9 @@ import { TheaterMasksAccent } from '@/components/three/TheaterMasksAccent';
 
 export function ShowShowcase({
   shows,
-  isDemoMode,
 }: {
   shows: DemoShow[];
-  isDemoMode: boolean;
+  isDemoMode?: boolean;
 }) {
   const { locale, t } = useLanguage();
 
@@ -35,13 +34,6 @@ export function ShowShowcase({
           {t.repertoire.hintPrefix} <strong>{t.repertoire.hintStrong}</strong>.
         </p>
       </div>
-
-      {isDemoMode && (
-        <div className="mt-6 rounded-xl border border-gold-500/30 bg-crimson-950/50 px-4 py-3 text-xs text-gold-200">
-          <strong>{t.repertoire.previewBannerStrong}</strong>{' '}
-          {t.repertoire.previewBannerBody}
-        </div>
-      )}
 
       <div className="mt-8 grid gap-6 sm:mt-12 sm:gap-8 lg:grid-cols-3">
         {shows.map((show, idx) => {
