@@ -154,7 +154,7 @@ export const DEMO_SHOWS: DemoShow[] = [
       'A Theatre of the Absurd production about social affectations, drawing-room intrigues, and everyday folly, uniting I.L. Caragiale’s biting irony with Eugène Ionesco’s lucid absurdity.',
     director: 'Regia: Gabriela Lovin',
     directorEn: 'Directed by Gabriela Lovin',
-    durationMinutes: 95,
+    durationMinutes: 50,
     maskVariant: 'duet',
     posterUrl: '/images/posters/academia-de-mofturi.jpg',
     nextDate: '2026-12-27T19:00:00+02:00',
