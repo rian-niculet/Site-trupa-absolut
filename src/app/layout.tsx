@@ -24,6 +24,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_APP_URL || 'https://trupa-absolut.ro'
+  ),
   title: 'Trupa Absolut — Teatru, Artă & Spectacole',
   description:
     'Trupă de tineri cu pasiune pentru teatru — spectacole clasice, comedie și dramă la Casa de Cultură a Studenților Galați.',
