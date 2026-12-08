@@ -213,8 +213,9 @@ export const TRANSLATIONS = {
             'Producțiile și momentele scenice ale Trupei Absolut din stagiunea 2022-2023.',
           productions: [
             {
-              title: 'Și totuși femeia',
-              note: 'Stagiunea 2022-2023 · Regia: Gabriela Lovin',
+              title: 'Și totuși... femeia',
+              note: 'Adaptare după I.L. Caragiale, Eugen Ionesco, A.P. Cehov · Stagiunea 2022-2023 · Regia: Gabriela Lovin',
+              slug: 'si-totusi-femeia',
             },
             {
               title: 'Jocul cu Nemurirea',
@@ -493,8 +494,9 @@ export const TRANSLATIONS = {
             'Productions and stage moments of Trupa Absolut from the 2022-2023 season.',
           productions: [
             {
-              title: 'Și totuși femeia',
-              note: '2022-2023 Season · Directed by Gabriela Lovin',
+              title: 'Și totuși... femeia',
+              note: 'Adapted from I.L. Caragiale, Eugène Ionesco, A.P. Chekhov · 2022-2023 Season · Directed by Gabriela Lovin',
+              slug: 'si-totusi-femeia',
             },
             {
               title: 'Jocul cu Nemurirea',
