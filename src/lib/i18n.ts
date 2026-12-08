@@ -206,15 +206,19 @@ export const TRANSLATIONS = {
           ],
         },
         {
-          id: 'inceputuri',
+          id: '2022-2023',
           season: 'Începuturile Trupei Absolut',
-          theme: 'Primii pași pe scenă',
+          theme: 'Stagiunea 2022-2023',
           summary:
-            'Povestea formării Trupei Absolut, primele repetiții și nucleul artistic care a pus bazele trupei.',
+            'Producțiile și momentele scenice ale Trupei Absolut din stagiunea 2022-2023.',
           productions: [
             {
-              title: 'Anul înființării & primele reprezentații',
-              note: 'Detaliile istorice exacte pot fi completate oricând.',
+              title: 'Și totuși femeia',
+              note: 'Stagiunea 2022-2023 · Regia: Gabriela Lovin',
+            },
+            {
+              title: 'Ivan Turbincă',
+              note: 'Stagiunea 2022-2023 · Regia: Gabriela Lovin',
             },
           ],
         },
@@ -476,15 +480,19 @@ export const TRANSLATIONS = {
           ],
         },
         {
-          id: 'inceputuri',
+          id: '2022-2023',
           season: 'Origins of Trupa Absolut',
-          theme: 'First Steps on Stage',
+          theme: '2022-2023 Season',
           summary:
-            'The story of how Trupa Absolut came together, our earliest rehearsals, and the founding artistic core.',
+            'Productions and stage moments of Trupa Absolut from the 2022-2023 season.',
           productions: [
             {
-              title: 'Founding Year & Early Performances',
-              note: 'Exact historical milestones can be filled in anytime.',
+              title: 'Și totuși femeia',
+              note: '2022-2023 Season · Directed by Gabriela Lovin',
+            },
+            {
+              title: 'Ivan Turbincă',
+              note: '2022-2023 Season · Directed by Gabriela Lovin',
             },
           ],
         },
