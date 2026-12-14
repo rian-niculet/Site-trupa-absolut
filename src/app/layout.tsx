@@ -49,6 +49,14 @@ export const metadata: Metadata = {
     title: 'Trupa Absolut — Teatru, Artă & Spectacole',
     description:
       'Trupă de tineri cu pasiune pentru teatru — spectacole clasice, comedie și dramă la Casa de Cultură a Studenților Galați.',
+    images: [
+      {
+        url: '/images/logo-teatrul-absolut.jpg',
+        width: 512,
+        height: 512,
+        alt: 'Logo Teatrul Absolut',
+      },
+    ],
   },
 };
 
