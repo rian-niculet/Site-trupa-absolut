@@ -177,6 +177,13 @@ export const TEAM_MEMBERS: TeamMemberItem[] = [
     roleEn: 'Member',
     photoUrl: '/images/team/dermengi-mihai-razvan.jpg',
   },
+  {
+    id: 'gheorghe-iulia-mihaela-daniela',
+    name: 'Gheorghe Iulia Mihaela Daniela',
+    role: 'Membru',
+    roleEn: 'Member',
+    photoUrl: '/images/team/gheorghe-iulia-mihaela-daniela.jpg',
+  },
 ];
 
 /** Former troupe members — add entries here with the same shape as TEAM_MEMBERS. */
